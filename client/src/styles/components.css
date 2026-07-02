@@ -1,0 +1,46 @@
+.btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+    font-weight:600;
+}
+
+.btn-primary{
+
+    background:var(--secondary);
+
+    color:var(--primary);
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+
+    border:2px solid white;
+
+    color:white;
+
+    background:transparent;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:30px;
+}

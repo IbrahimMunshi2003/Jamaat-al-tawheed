@@ -1,0 +1,147 @@
+.gallery-page {
+  padding: 30px;
+}
+
+.upload-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.upload-form h2 {
+  color: #09001c;
+}
+
+.upload-form input,
+.upload-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.upload-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.upload-form input:focus,
+.upload-form textarea:focus {
+  border-color: #6c63ff;
+}
+
+.upload-form button {
+  background: #09001c;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.upload-form button:hover {
+  background: #6c63ff;
+}
+
+.gallery-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.gallery-item {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.gallery-content {
+  padding: 20px;
+}
+
+.gallery-content h3 {
+  margin-bottom: 10px;
+  color: #09001c;
+}
+
+.gallery-content p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.gallery-content button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #dc3545;
+  color: white;
+  transition: 0.3s;
+}
+
+.gallery-content button:hover {
+  background: #bb2d3b;
+}
+
+.empty-gallery {
+  grid-column: 1/-1;
+  text-align: center;
+  background: white;
+  padding: 60px;
+  border-radius: 15px;
+  color: #777;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.gallery-card{
+    width:420px;
+    height:280px;
+    flex-shrink:0;
+    overflow:hidden;
+    border-radius:18px;
+    position:relative;
+}
+
+.gallery-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.gallery-scroll{
+    display:flex;
+    gap:24px;
+    overflow-x:auto;
+    padding:20px 8%;
+}
+
+.gallery-scroll>*{
+    flex:0 0 auto;
+}
+main{
+    width:100%;
+    overflow:hidden;
+}

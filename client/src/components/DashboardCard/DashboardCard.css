@@ -1,0 +1,27 @@
+.dashboard-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:18px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.dashboard-card h3{
+
+color:#666;
+
+}
+
+.dashboard-card h1{
+
+margin-top:15px;
+
+font-size:40px;
+
+color:#09001C;
+
+}

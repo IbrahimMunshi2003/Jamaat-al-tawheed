@@ -1,0 +1,31 @@
+.activities{
+    background:#f8f8f8;
+    padding:100px 0;
+}
+
+.activities-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.activity-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.activity-card:hover{
+    transform:translateY(-8px);
+}
+
+.activity-card h3{
+    color:#09001C;
+    margin-bottom:15px;
+}
+
+.activity-card p{
+    color:#555;
+}

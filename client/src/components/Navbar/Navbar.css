@@ -1,0 +1,90 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 92px;
+    background: #09001c;
+    z-index: 999;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+    width: min(92%, 1300px);
+    min-height: 92px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.nav-brand-text h2 {
+    color: #fff;
+    margin: 0;
+    font-size: 24px;
+}
+
+.nav-brand-text span {
+    color: #d4af37;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #fff;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+.youtube-btn {
+    background: #d4af37;
+    color: #09001c;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: transform 0.3s ease;
+}
+
+.youtube-btn:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+    .nav-links {
+        display: none;
+    }
+
+    .nav-brand-text h2 {
+        font-size: 20px;
+    }
+
+    .nav-logo {
+        width: 50px;
+        height: 50px;
+    }
+}

@@ -1,0 +1,26 @@
+.container{
+    width:min(90%,var(--container));
+    margin:auto;
+}
+
+.section{
+    padding:90px 0;
+}
+
+.flex{
+    display:flex;
+}
+
+.grid{
+    display:grid;
+}
+
+.center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.text-center{
+    text-align:center;
+}

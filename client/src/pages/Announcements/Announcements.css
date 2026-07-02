@@ -1,0 +1,134 @@
+.announcement {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: #D4AF37;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.section-title h2 {
+    margin-top: 10px;
+    font-size: 38px;
+    color: #09001C;
+}
+
+.announcement-card {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    background: #fff;
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,.08);
+
+    transition: .3s;
+}
+
+.announcement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+.announcement-date {
+    min-width: 90px;
+    height: 90px;
+
+    background: #09001C;
+    color: white;
+
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.announcement-date span {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.announcement-date small {
+    margin-top: 6px;
+    letter-spacing: 2px;
+    color: #D4AF37;
+    font-weight: 600;
+}
+
+.announcement-content {
+    flex: 1;
+}
+
+.announcement-content h3 {
+    color: #09001C;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.announcement-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.announcement-location {
+    color: #D4AF37;
+    font-weight: 600;
+}
+
+.announcement-content .featured {
+    display: inline-block;
+    margin-left: 12px;
+    padding: 4px 10px;
+
+    background: #D4AF37;
+    color: #09001C;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media (max-width:768px){
+
+    .announcement-card{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .announcement-date{
+        width:90px;
+        height:90px;
+    }
+
+    .announcement-content h3{
+        font-size:22px;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+}
